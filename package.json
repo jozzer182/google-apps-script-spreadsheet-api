@@ -1,0 +1,22 @@
+{
+  "name": "google-apps-script-spreadsheet-api",
+  "version": "1.0.0",
+  "description": "A Google Apps Script project for managing spreadsheet data via REST API",
+  "devDependencies": {
+    "@types/google-apps-script": "^1.0.83"
+  },
+  "scripts": {
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "watch": "clasp push --watch",
+    "open": "clasp open",
+    "deploy": "clasp deploy"
+  },
+  "keywords": [
+    "google-apps-script",
+    "clasp",
+    "spreadsheet",
+    "api"
+  ],
+  "license": "MIT"
+}
